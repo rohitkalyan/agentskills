@@ -15,7 +15,7 @@
     "prepublishOnly": "node -e \"throw new Error('Local package only; publication requires a deliberate release change')\""
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "1.32.2",
+    "@modelcontextprotocol/sdk": "1.32.3",
     "smol-toml": "1.9.1",
     "yaml": "2.9.1"
   }
